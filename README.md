@@ -13,7 +13,7 @@ Un modèle entraîné sur les images d'un seul circuit apprend ce circuit, pas l
 
 ## Résultats
 - Le modèle n'a jamais vu de vraie image pendant l'entraînement.
-- **Conduite sans erreur sur 7 des 10 circuits du simulateur**, dont aucun n'a servi à l'entraînement.
+- **Conduite sans erreur sur 9 des 10 circuits du simulateur**, dont aucun n'a servi à l'entraînement.
 - Sur 6 000 images réelles jamais vues : **89 % de virages correctement identifiés** (gauche / tout droit / droite), **sans aucune confusion entre gauche et droite**.
 
 ## Outils
